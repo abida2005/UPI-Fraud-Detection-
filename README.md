@@ -17,6 +17,11 @@ This project is a web based system designed to detect potential UPI frauds Using
 - **Visualization:**	Matplotlib, Seaborn
 - **Hosting:** GitHub Pages / Render / Localhost  
 
+## Screenshots
+
+### Home Page
+![Home Page](static/images/Landing Page(1).png)
+
 📄 Published Research Paper: 
 - UPI Fraud Detection Using Machine Learning — International Journal for Research Trends and Innovation (IJRTI), Volume 10, Issue 10, October 2025 (Paper ID: IJRTI2510035). Authors: Abida Shaikh.
 
